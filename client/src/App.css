@@ -1,0 +1,74 @@
+header
+{
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.template {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form input {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 2px solid #ccc;
+  background-color: #f7f7f7;
+}
+
+form button {
+  background-color: rgb(250,193,169);
+  color: #fff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 13px;
+  width: 131px;
+}
+
+form button:hover {
+  background-color:rgb(254, 233, 236);
+}
+
+.picts {
+  width: 200px;
+}
+.MuiGrid2-root{
+  gap: 15px;
+  padding-top: 80px;
+}
+.buttonNav{
+  width: 240px;
+  height: 100px;
+}
+
+.gif{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+.imggif{
+   border: solid  rgb(250,193,169) 0.5px;
+   margin-left: 5px;
+   margin-right: 5px;
+
+}
+ 
+
